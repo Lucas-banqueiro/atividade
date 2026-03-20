@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<header><h1>cadastre-se</h1></header>
+<main>
+    <fieldset>
+        <legend>Dados Pessoal</legend>
+        <label for="nome">Nome</label>
+        <input type="text" name="Nome" id="nome">
+        <br><br>
+        <label for="email">Email</label>
+        <input required type="email"  name="Email">
+        <br><br>
+        <label for="senha">Senha</label>
+        <input type="password" name="senha">
+        <br><br>
+        <label for="data">Data de nascimento</label>
+        <input type="date" name="data" id="data">
+        <br><br>
+        <label for="idade">Idade</label>
+        <input type="number" id="idade" name="idade" min="0" max="100">
+        <br><br>
+        <label for="">Genero</label>
+        <input type="radio" name="genero"> Masculino
+        <input type="radio" name="genero"> Feminino
+        <br><br>
+        <label for="estado">Estado</label>
+        <select name="estado">
+            <option value="ba">bahia</option>
+            <option value="sp">são paulo</option>
+            <option value="rj">rio de janeiro</option>
+            <option value="ce">Ceará</option>
+            <option value="AM">Amazonas</option>
+            <option value="AC">Acre</option>
+        </select>
+
+    </fieldset>
+</main>
+ <footer>
+    <label for="fale">fale sobre você</label><br>
+    <textarea name="" id="" cols="30" rows="10"></textarea>
+    <br><br>
+   <input type="checkbox"
+name="termos" />
+Aceito os termos
+
+</footer>
+</body>
+</html>
